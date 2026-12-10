@@ -1,0 +1,12 @@
+# The dataset was shared privately by the authors - never commit it
+data/
+*.xlsx
+*.xls
+*.csv
+*.pkl
+*.nc
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+__pycache__/
