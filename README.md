@@ -1,7 +1,5 @@
 # Sound symbolism re-analysis: D'Anselmo et al. (2019)
 
-Term paper (3 CP, Linear Models, Ruhr-Universität Bochum) by Nikhila Gadge.
-
 Re-analysis of:
 
 > D'Anselmo, A., Prete, G., Zdybek, P., Tommasi, L., & Brancucci, A. (2019).
