@@ -10,3 +10,6 @@ data/
 .Rhistory
 .Rproj.user/
 __pycache__/
+
+# Private reference scripts, not published
+archive/

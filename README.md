@@ -23,15 +23,13 @@ crossed random effects for participants and words:
 
 ## Steps
 
-1. **Replication** of the original analysis — [`R/01_replicate_paper.R`](R/01_replicate_paper.R),
-   [`python/replicate.py`](python/replicate.py).
-   All one-sample t-tests reproduce exactly, using a chance level of 33.33 and the
-   five excluded words per group reconstructed from the data (see
-   [`R/00_load_data.R`](R/00_load_data.R)); the ANOVAs reproduce to within rounding.
-2. **GLMM** (frequentist, `lme4`) — [`R/02_glmm.R`](R/02_glmm.R).
-3. **Bayesian GLMM** (`brms`) with a region of practical equivalence for the group
-   difference — [`R/03_bayes.R`](R/03_bayes.R); Python prototype in
-   [`python/glmm_bayes.py`](python/glmm_bayes.py).
+1. **Replication** of the original analysis (t-tests and ANOVAs).
+2. **Bayesian GLMM** (`brms`): mixed-effects logistic regression with crossed random
+   effects for participants and words, with a region of practical equivalence for the
+   group difference.
+3. **Frequentist GLMM** (`lme4`) for comparison.
+
+The R analysis is work in progress. A Python prototype is in [`python/`](python/).
 
 ## Data
 
